@@ -1,0 +1,190 @@
+[2025-12-27 06:47:31] Splitting transcript by semester (2-column aware)...
+[2025-12-27 06:47:31] Extracting course codes + counts...
+[2025-12-27 06:47:31] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 06:47:31] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 06:47:31] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 06:47:31] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 06:47:31] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 06:47:31] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 06:47:31] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 06:47:31] Done: processed/split/
+[2025-12-27 07:37:27] Splitting transcript by semester (2-column aware)...
+[2025-12-27 07:37:27] Extracting course codes + counts...
+[2025-12-27 07:37:27] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 07:37:27] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 07:37:27] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 07:37:27] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 07:37:27] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 07:37:27] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 07:37:27] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 07:37:27] Done: processed/split/
+[2025-12-27 07:48:47] Splitting transcript by semester (2-column aware)...
+[2025-12-27 07:48:47] Extracting course codes + counts...
+[2025-12-27 07:48:47] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 07:48:47] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 07:48:47] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 07:48:47] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 07:48:47] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 07:48:47] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 07:48:47] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 07:48:47] Done: processed/split/
+[2025-12-27 07:55:17] Splitting transcript by semester (2-column aware)...
+[2025-12-27 07:55:17] Extracting course codes + counts...
+[2025-12-27 07:55:17] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 07:55:17] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 07:55:17] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 07:55:17] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 07:55:17] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 07:55:17] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 07:55:17] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 07:55:17] Done: processed/split/
+[2025-12-27 07:59:15] Splitting transcript by semester (2-column aware)...
+[2025-12-27 07:59:15] Extracting course codes + counts...
+[2025-12-27 07:59:15] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 07:59:15] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 07:59:15] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 07:59:15] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 07:59:15] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 07:59:15] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 07:59:15] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 07:59:15] Done: processed/split/
+[2025-12-27 08:00:35] Splitting transcript by semester (2-column aware)...
+[2025-12-27 08:00:35] Extracting course codes + counts...
+[2025-12-27 08:00:35] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 08:00:35] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 08:00:35] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 08:00:35] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 08:00:35] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 08:00:35] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 08:00:35] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 08:00:35] Done: processed/split/
+[2025-12-27 08:04:39] Splitting transcript by semester (2-column aware)...
+[2025-12-27 08:04:39] Extracting course codes + counts...
+[2025-12-27 08:04:39] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 08:04:39] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 08:04:39] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 08:04:39] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 08:04:39] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 08:04:39] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 08:04:39] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 08:04:39] Done: processed/split/
+[2025-12-27 08:06:27] Splitting transcript by semester (2-column aware)...
+[2025-12-27 08:06:27] Extracting course codes + counts...
+[2025-12-27 08:06:27] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 08:06:27] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 08:06:27] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 08:06:27] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 08:06:27] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 08:06:27] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 08:06:27] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 08:06:27] Done: processed/split/
+[2025-12-27 08:51:49] Splitting transcript by semester (2-column aware)...
+[2025-12-27 08:51:49] Extracting course codes + counts...
+[2025-12-27 08:51:49] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 08:51:49] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 08:51:49] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 08:51:49] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 08:51:49] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 08:51:49] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 08:51:49] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 08:51:49] Done: processed/split/
+[2025-12-27 08:54:38] Splitting transcript by semester (2-column aware)...
+[2025-12-27 08:54:38] Extracting course codes + counts...
+[2025-12-27 08:54:38] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 08:54:38] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 08:54:38] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 08:54:38] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 08:54:38] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 08:54:38] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 08:54:38] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 08:54:38] Done: processed/split/
+[2025-12-27 09:00:25] Splitting transcript by semester (2-column aware)...
+[2025-12-27 09:00:25] Extracting course codes + counts...
+[2025-12-27 09:00:25] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 09:00:25] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 09:00:25] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 09:00:25] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 09:00:25] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 09:00:25] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 09:00:25] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 09:00:25] Done: processed/split/
+[2025-12-27 09:04:54] Splitting transcript by semester (2-column aware)...
+[2025-12-27 09:04:54] Extracting course codes + counts...
+[2025-12-27 09:04:55] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 09:04:55] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 09:04:55] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 09:04:55] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 09:04:55] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 09:04:55] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 09:04:55] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 09:04:55] Done: processed/split/
+[2025-12-27 09:10:43] Splitting transcript by semester (2-column aware)...
+[2025-12-27 09:10:43] Extracting course codes + counts...
+[2025-12-27 09:10:43] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 09:10:43] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 09:10:43] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 09:10:43] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 09:10:43] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 09:10:43] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 09:10:43] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 09:10:43] Done: processed/split/
+[2025-12-27 09:31:27] Splitting transcript by semester (2-column aware)...
+[2025-12-27 09:31:27] Extracting course codes + counts...
+[2025-12-27 09:31:27] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 09:31:27] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 09:31:28] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 09:31:28] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 09:31:28] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 09:31:28] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 09:31:28] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 09:31:28] Done: processed/split/
+[2025-12-27 09:45:16] Splitting transcript by semester (2-column aware)...
+[2025-12-27 09:45:16] Extracting course codes + counts...
+[2025-12-27 09:45:16] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 09:45:16] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 09:45:16] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 09:45:16] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 09:45:16] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 09:45:16] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 09:45:16] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 09:45:16] Done: processed/split/
+[2025-12-29 00:17:03] Splitting transcript by semester (2-column aware)...
+[2025-12-29 00:17:03] Extracting course codes + counts...
+[2025-12-29 00:17:03] Semester=First_Semester_2024_2025 courses=7
+[2025-12-29 00:17:03] Semester=First_Semester_2025_2026 courses=7
+[2025-12-29 00:17:03] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-29 00:17:03] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-29 00:17:03] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-29 00:17:03] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-29 00:17:03] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-29 00:17:03] Done: processed/split/
+[2025-12-29 00:32:39] Splitting transcript by semester (2-column aware)...
+[2025-12-29 00:32:39] Extracting course codes + counts...
+[2025-12-29 00:32:39] Semester=First_Semester_2024_2025 courses=7
+[2025-12-29 00:32:39] Semester=First_Semester_2025_2026 courses=7
+[2025-12-29 00:32:39] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-29 00:32:39] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-29 00:32:39] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-29 00:32:39] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-29 00:32:39] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-29 00:32:39] Done: processed/split/
+[2025-12-29 00:37:30] Splitting transcript by semester (2-column aware)...
+[2025-12-29 00:37:30] Extracting course codes + counts...
+[2025-12-29 00:37:30] Semester=First_Semester_2024_2025 courses=7
+[2025-12-29 00:37:30] Semester=First_Semester_2025_2026 courses=7
+[2025-12-29 00:37:30] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-29 00:37:30] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-29 00:37:30] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-29 00:37:30] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-29 00:37:30] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-29 00:37:30] Done: processed/split/
+[2025-12-29 14:46:49] Splitting transcript by semester (2-column aware)...
+[2025-12-29 14:46:49] Extracting course codes + counts...
+[2025-12-29 14:46:49] Semester=First_Semester_2024_2025 courses=7
+[2025-12-29 14:46:49] Semester=First_Semester_2025_2026 courses=7
+[2025-12-29 14:46:49] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-29 14:46:49] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-29 14:46:49] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-29 14:46:49] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-29 14:46:49] Wrote: /home/sherif453/os_final_exam/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-29 14:46:49] Done: processed/split/

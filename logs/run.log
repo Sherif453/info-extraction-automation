@@ -1,0 +1,483 @@
+[2025-12-27 07:37:26] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 07:37:27] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 07:37:27] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 07:37:27] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 07:37:27] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 07:37:28] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 07:37:28] All steps completed.
+[2025-12-27 07:46:29] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 07:46:30] ERROR: Failed: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 07:47:01] Cleaning processed outputs...
+[2025-12-27 07:47:01] Clean done.
+[2025-12-27 07:48:46] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 07:48:46] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 07:48:47] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 07:48:47] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 07:48:47] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 07:48:47] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 07:48:47] All steps completed.
+[2025-12-27 07:51:19] Cleaning processed outputs...
+[2025-12-27 07:51:19] Clean done.
+[2025-12-27 07:55:17] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 07:55:17] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 07:55:17] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 07:55:17] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 07:55:17] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 07:55:18] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 07:55:18] All steps completed.
+[2025-12-27 07:55:18] Cleaning processed outputs...
+[2025-12-27 07:55:18] Clean done.
+[2025-12-27 07:58:55] Cleaning processed outputs...
+[2025-12-27 07:58:55] Clean done.
+[2025-12-27 07:59:15] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 07:59:15] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 07:59:15] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 07:59:15] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 07:59:15] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 07:59:16] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 07:59:16] All steps completed.
+[2025-12-27 07:59:17] Cleaning processed outputs...
+[2025-12-27 07:59:17] Clean done.
+[2025-12-27 08:00:35] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 08:00:35] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 08:00:35] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 08:00:35] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 08:00:35] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 08:00:36] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 08:00:36] All steps completed.
+[2025-12-27 08:00:36] Cleaning processed outputs...
+[2025-12-27 08:00:36] Clean done.
+[2025-12-27 08:04:38] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 08:04:38] Converting transcript.pdf -> raw/text/transcript.txt
+[2025-12-27 08:04:38] Detected Major='Computer Science'
+[2025-12-27 08:04:38] Credits Completed='62.0'
+[2025-12-27 08:04:38] Computed major_key='computer_science'
+[2025-12-27 08:04:38] Selected plan PDF: course_plan_computer_science.pdf
+[2025-12-27 08:04:38] Copied selected plan -> raw/pdf/course_plan.pdf (exam-required name)
+[2025-12-27 08:04:38] Converting selected course_plan.pdf -> raw/text/course_plan.txt
+[2025-12-27 08:04:39] Created processed/reports/student_info.txt
+[2025-12-27 08:04:39] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 08:04:39] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 08:04:39] Splitting transcript by semester (2-column aware)...
+[2025-12-27 08:04:39] Extracting course codes + counts...
+[2025-12-27 08:04:39] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 08:04:39] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 08:04:39] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 08:04:39] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 08:04:39] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 08:04:39] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 08:04:39] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 08:04:39] Done: processed/split/
+[2025-12-27 08:04:39] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 08:04:39] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 08:04:39] Sorting semester files...
+[2025-12-27 08:04:39] Writing final_transcript_summary.txt...
+[2025-12-27 08:04:39] Creating Remaining_Courses...
+[2025-12-27 08:04:39] WARN: No course codes extracted from course_plan.txt.
+[2025-12-27 08:04:39] Done: processed/merged/
+[2025-12-27 08:04:39] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 08:04:39] All steps completed.
+[2025-12-27 08:04:39] Cleaning processed outputs...
+[2025-12-27 08:04:39] Clean done.
+[2025-12-27 08:06:27] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 08:06:27] Converting transcript.pdf -> raw/text/transcript.txt
+[2025-12-27 08:06:27] Detected Major='Computer Science'
+[2025-12-27 08:06:27] Credits Completed='62.0'
+[2025-12-27 08:06:27] Computed major_key='computer_science'
+[2025-12-27 08:06:27] Selected plan PDF: course_plan_computer_science.pdf
+[2025-12-27 08:06:27] Copied selected plan -> raw/pdf/course_plan.pdf (exam-required name)
+[2025-12-27 08:06:27] Converting selected course_plan.pdf -> raw/text/course_plan.txt
+[2025-12-27 08:06:27] Created processed/reports/student_info.txt
+[2025-12-27 08:06:27] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 08:06:27] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 08:06:27] Splitting transcript by semester (2-column aware)...
+[2025-12-27 08:06:27] Extracting course codes + counts...
+[2025-12-27 08:06:27] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 08:06:27] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 08:06:27] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 08:06:27] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 08:06:27] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 08:06:27] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 08:06:27] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 08:06:27] Done: processed/split/
+[2025-12-27 08:06:27] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 08:06:27] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 08:06:27] Sorting semester files...
+[2025-12-27 08:06:28] Writing final_transcript_summary.txt...
+[2025-12-27 08:06:28] Creating Remaining_Courses...
+[2025-12-27 08:06:28] WARN: No course codes extracted from course_plan.txt.
+[2025-12-27 08:06:28] Done: processed/merged/
+[2025-12-27 08:06:28] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 08:06:28] All steps completed.
+[2025-12-27 08:50:31] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 08:50:31] Converting transcript.pdf -> raw/text/transcript.txt
+[2025-12-27 08:50:32] Detected Major='Computer Science'
+[2025-12-27 08:50:32] Credits Completed='62.0'
+[2025-12-27 08:50:32] Computed major_key='computer_science'
+[2025-12-27 08:50:32] Selected plan PDF: course_plan_computer_science.pdf
+[2025-12-27 08:50:32] Copied selected plan -> raw/pdf/course_plan.pdf (exam-required name)
+[2025-12-27 08:50:32] Converting selected course_plan.pdf -> raw/text/course_plan.txt
+/home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh: line 110: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/reports/student_info.txt: Permission denied
+[2025-12-27 08:50:32] ERROR: Failed: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 08:50:32] Cleaning processed outputs...
+[2025-12-27 08:50:32] Clean done.
+[2025-12-27 08:51:49] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 08:51:49] Converting transcript.pdf -> raw/text/transcript.txt
+[2025-12-27 08:51:49] Detected Major='Computer Science'
+[2025-12-27 08:51:49] Credits Completed='62.0'
+[2025-12-27 08:51:49] Computed major_key='computer_science'
+[2025-12-27 08:51:49] Selected plan PDF: course_plan_computer_science.pdf
+[2025-12-27 08:51:49] Copied selected plan -> raw/pdf/course_plan.pdf (exam-required name)
+[2025-12-27 08:51:49] Converting selected course_plan.pdf -> raw/text/course_plan.txt
+[2025-12-27 08:51:49] Created processed/reports/student_info.txt
+[2025-12-27 08:51:49] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 08:51:49] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 08:51:49] Splitting transcript by semester (2-column aware)...
+[2025-12-27 08:51:49] Extracting course codes + counts...
+[2025-12-27 08:51:49] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 08:51:49] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 08:51:49] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 08:51:49] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 08:51:49] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 08:51:49] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 08:51:49] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 08:51:49] Done: processed/split/
+[2025-12-27 08:51:49] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 08:51:49] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 08:51:49] Sorting semester files...
+[2025-12-27 08:51:50] Writing final_transcript_summary.txt...
+[2025-12-27 08:51:50] Creating Remaining_Courses...
+[2025-12-27 08:51:50] WARN: No course codes extracted from course_plan.txt.
+[2025-12-27 08:51:50] Done: processed/merged/
+[2025-12-27 08:51:50] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 08:51:50] All steps completed.
+[2025-12-27 08:51:50] Cleaning processed outputs...
+[2025-12-27 08:51:50] Clean done.
+[2025-12-27 08:54:38] Cleaning processed outputs...
+[2025-12-27 08:54:38] Clean done.
+[2025-12-27 08:54:38] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 08:54:38] Converting transcript.pdf -> raw/text/transcript.txt
+[2025-12-27 08:54:38] Detected Major='Computer Science'
+[2025-12-27 08:54:38] Credits Completed='62.0'
+[2025-12-27 08:54:38] Computed major_key='computer_science'
+[2025-12-27 08:54:38] Selected plan PDF: course_plan_computer_science.pdf
+[2025-12-27 08:54:38] Copied selected plan -> raw/pdf/course_plan.pdf (exam-required name)
+[2025-12-27 08:54:38] Converting selected course_plan.pdf -> raw/text/course_plan.txt
+[2025-12-27 08:54:38] Created processed/reports/student_info.txt
+[2025-12-27 08:54:38] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 08:54:38] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 08:54:38] Splitting transcript by semester (2-column aware)...
+[2025-12-27 08:54:38] Extracting course codes + counts...
+[2025-12-27 08:54:38] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 08:54:38] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 08:54:38] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 08:54:38] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 08:54:38] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 08:54:38] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 08:54:38] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 08:54:38] Done: processed/split/
+[2025-12-27 08:54:38] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 08:54:38] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 08:54:38] Sorting semester files...
+[2025-12-27 08:54:38] Writing final_transcript_summary.txt...
+[2025-12-27 08:54:39] Creating Remaining_Courses...
+[2025-12-27 08:54:39] WARN: No course codes extracted from course_plan.txt.
+[2025-12-27 08:54:39] Done: processed/merged/
+[2025-12-27 08:54:39] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 08:54:39] All steps completed.
+[2025-12-27 09:00:24] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 09:00:24] Converting transcript.pdf -> raw/text/transcript.txt
+[2025-12-27 09:00:25] Detected Major='Computer Science'
+[2025-12-27 09:00:25] Credits Completed='62.0'
+[2025-12-27 09:00:25] Computed major_key='computer_science'
+[2025-12-27 09:00:25] Selected plan PDF: course_plan_computer_science.pdf
+[2025-12-27 09:00:25] Copied selected plan -> raw/pdf/course_plan.pdf (exam-required name)
+[2025-12-27 09:00:25] Converting selected course_plan.pdf -> raw/text/course_plan.txt
+[2025-12-27 09:00:25] Created processed/reports/student_info.txt
+[2025-12-27 09:00:25] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 09:00:25] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 09:00:25] Splitting transcript by semester (2-column aware)...
+[2025-12-27 09:00:25] Extracting course codes + counts...
+[2025-12-27 09:00:25] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 09:00:25] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 09:00:25] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 09:00:25] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 09:00:25] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 09:00:25] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 09:00:25] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 09:00:25] Done: processed/split/
+[2025-12-27 09:00:25] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 09:00:25] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 09:00:25] Sorting semester files...
+[2025-12-27 09:00:25] Writing final_transcript_summary.txt...
+[2025-12-27 09:00:25] Creating Remaining_Courses...
+[2025-12-27 09:00:25] WARN: No course codes extracted from course_plan.txt.
+[2025-12-27 09:00:25] Done: processed/merged/
+[2025-12-27 09:00:25] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 09:00:25] All steps completed.
+[2025-12-27 09:04:54] Cleaning processed outputs...
+[2025-12-27 09:04:54] Clean done.
+[2025-12-27 09:04:54] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 09:04:54] Converting transcript.pdf -> raw/text/transcript.txt
+[2025-12-27 09:04:54] Detected Major='Computer Science'
+[2025-12-27 09:04:54] Credits Completed='62.0'
+[2025-12-27 09:04:54] Computed major_key='computer_science'
+[2025-12-27 09:04:54] Selected plan PDF: course_plan_computer_science.pdf
+[2025-12-27 09:04:54] Copied selected plan -> raw/pdf/course_plan.pdf (exam-required name)
+[2025-12-27 09:04:54] Converting selected course_plan.pdf -> raw/text/course_plan.txt
+[2025-12-27 09:04:54] Created processed/reports/student_info.txt
+[2025-12-27 09:04:54] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 09:04:54] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 09:04:54] Splitting transcript by semester (2-column aware)...
+[2025-12-27 09:04:54] Extracting course codes + counts...
+[2025-12-27 09:04:55] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 09:04:55] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 09:04:55] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 09:04:55] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 09:04:55] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 09:04:55] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 09:04:55] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 09:04:55] Done: processed/split/
+[2025-12-27 09:04:55] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 09:04:55] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 09:04:55] Sorting semester files...
+[2025-12-27 09:04:55] Writing final_transcript_summary.txt...
+[2025-12-27 09:04:55] Creating Remaining_Courses...
+[2025-12-27 09:04:55] WARN: No course codes extracted from course_plan.txt.
+[2025-12-27 09:04:55] Done: processed/merged/
+[2025-12-27 09:04:55] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 09:04:55] All steps completed.
+[2025-12-27 09:10:43] Cleaning processed outputs...
+[2025-12-27 09:10:43] Clean done.
+[2025-12-27 09:10:43] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 09:10:43] Converting transcript.pdf -> raw/text/transcript.txt
+[2025-12-27 09:10:43] Detected Major='Computer Science'
+[2025-12-27 09:10:43] Credits Completed='62.0'
+[2025-12-27 09:10:43] Computed major_key='computer_science'
+[2025-12-27 09:10:43] Selected plan PDF: course_plan_computer_science.pdf
+[2025-12-27 09:10:43] Copied selected plan -> raw/pdf/course_plan.pdf (exam-required name)
+[2025-12-27 09:10:43] Converting selected course_plan.pdf -> raw/text/course_plan.txt
+[2025-12-27 09:10:43] Created processed/reports/student_info.txt
+[2025-12-27 09:10:43] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 09:10:43] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 09:10:43] Splitting transcript by semester (2-column aware)...
+[2025-12-27 09:10:43] Extracting course codes + counts...
+[2025-12-27 09:10:43] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 09:10:43] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 09:10:43] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 09:10:43] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 09:10:43] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 09:10:43] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 09:10:43] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 09:10:43] Done: processed/split/
+[2025-12-27 09:10:43] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 09:10:43] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 09:10:43] Sorting semester files...
+[2025-12-27 09:10:43] Writing final_transcript_summary.txt...
+[2025-12-27 09:10:44] Creating Remaining_Courses...
+[2025-12-27 09:10:44] WARN: No course codes extracted from course_plan.txt.
+[2025-12-27 09:10:44] Done: processed/merged/
+[2025-12-27 09:10:44] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 09:10:44] All steps completed.
+[2025-12-27 09:26:57] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 09:26:57] Converting transcript.pdf -> raw/text/transcript.txt
+[2025-12-27 09:26:58] Detected Major='Computer Science'
+[2025-12-27 09:26:58] Credits Completed='62.0'
+[2025-12-27 09:26:58] Computed major_key='computer_science'
+[2025-12-27 09:26:58] Selected plan PDF: course_plan_computer_science.pdf
+[2025-12-27 09:26:58] Copied selected plan -> raw/pdf/course_plan.pdf (exam-required name)
+[2025-12-27 09:26:58] Converting selected course_plan.pdf -> raw/text/course_plan.txt
+/home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh: line 110: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/reports/student_info.txt: Permission denied
+[2025-12-27 09:26:58] ERROR: Failed: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 09:31:27] Cleaning processed outputs...
+[2025-12-27 09:31:27] Clean done.
+[2025-12-27 09:31:27] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 09:31:27] Converting transcript.pdf -> raw/text/transcript.txt
+[2025-12-27 09:31:27] Detected Major='Computer Science'
+[2025-12-27 09:31:27] Credits Completed='62.0'
+[2025-12-27 09:31:27] Computed major_key='computer_science'
+[2025-12-27 09:31:27] Selected plan PDF: course_plan_computer_science.pdf
+[2025-12-27 09:31:27] Copied selected plan -> raw/pdf/course_plan.pdf (exam-required name)
+[2025-12-27 09:31:27] Converting selected course_plan.pdf -> raw/text/course_plan.txt
+[2025-12-27 09:31:27] Created processed/reports/student_info.txt
+[2025-12-27 09:31:27] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 09:31:27] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 09:31:27] Splitting transcript by semester (2-column aware)...
+[2025-12-27 09:31:27] Extracting course codes + counts...
+[2025-12-27 09:31:27] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 09:31:27] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 09:31:28] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 09:31:28] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 09:31:28] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 09:31:28] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 09:31:28] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 09:31:28] Done: processed/split/
+[2025-12-27 09:31:28] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 09:31:28] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 09:31:28] Sorting semester files...
+[2025-12-27 09:31:28] Writing final_transcript_summary.txt...
+[2025-12-27 09:31:28] Creating Remaining_Courses...
+[2025-12-27 09:31:28] WARN: No course codes extracted from course_plan.txt.
+[2025-12-27 09:31:28] Done: processed/merged/
+[2025-12-27 09:31:28] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 09:31:28] All steps completed.
+[2025-12-27 09:45:16] Cleaning processed outputs...
+[2025-12-27 09:45:16] Clean done.
+[2025-12-27 09:45:16] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 09:45:16] Converting transcript.pdf -> raw/text/transcript.txt
+[2025-12-27 09:45:16] Detected Major='Computer Science'
+[2025-12-27 09:45:16] Credits Completed='62.0'
+[2025-12-27 09:45:16] Computed major_key='computer_science'
+[2025-12-27 09:45:16] Selected plan PDF: course_plan_computer_science.pdf
+[2025-12-27 09:45:16] Copied selected plan -> raw/pdf/course_plan.pdf (exam-required name)
+[2025-12-27 09:45:16] Converting selected course_plan.pdf -> raw/text/course_plan.txt
+[2025-12-27 09:45:16] Created processed/reports/student_info.txt
+[2025-12-27 09:45:16] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-27 09:45:16] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 09:45:16] Splitting transcript by semester (2-column aware)...
+[2025-12-27 09:45:16] Extracting course codes + counts...
+[2025-12-27 09:45:16] Semester=First_Semester_2024_2025 courses=7
+[2025-12-27 09:45:16] Semester=First_Semester_2025_2026 courses=7
+[2025-12-27 09:45:16] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-27 09:45:16] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-27 09:45:16] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-27 09:45:16] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-27 09:45:16] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-27 09:45:16] Done: processed/split/
+[2025-12-27 09:45:16] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-27 09:45:16] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 09:45:16] Sorting semester files...
+[2025-12-27 09:45:16] Writing final_transcript_summary.txt...
+[2025-12-27 09:45:17] Creating Remaining_Courses...
+[2025-12-27 09:45:17] WARN: No course codes extracted from course_plan.txt.
+[2025-12-27 09:45:17] Done: processed/merged/
+[2025-12-27 09:45:17] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-27 09:45:17] All steps completed.
+[2025-12-29 00:17:02] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-29 00:17:02] Converting transcript.pdf -> raw/text/transcript.txt
+[2025-12-29 00:17:03] Detected Major='Computer Science'
+[2025-12-29 00:17:03] Credits Completed='62.0'
+[2025-12-29 00:17:03] Computed major_key='computer_science'
+[2025-12-29 00:17:03] Found existing raw/text/course_plan.txt with course codes -> preserving it (no overwrite).
+[2025-12-29 00:17:03] Created processed/reports/student_info.txt
+[2025-12-29 00:17:03] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-29 00:17:03] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-29 00:17:03] Splitting transcript by semester (2-column aware)...
+[2025-12-29 00:17:03] Extracting course codes + counts...
+[2025-12-29 00:17:03] Semester=First_Semester_2024_2025 courses=7
+[2025-12-29 00:17:03] Semester=First_Semester_2025_2026 courses=7
+[2025-12-29 00:17:03] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-29 00:17:03] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-29 00:17:03] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-29 00:17:03] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-29 00:17:03] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-29 00:17:03] Done: processed/split/
+[2025-12-29 00:17:03] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-29 00:17:03] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-29 00:17:03] Sorting semester files...
+[2025-12-29 00:17:03] Writing final_transcript_summary.txt...
+[2025-12-29 00:17:03] Creating Remaining_Courses...
+[2025-12-29 00:17:03] Done: processed/merged/
+[2025-12-29 00:17:03] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-29 00:17:03] All steps completed.
+[2025-12-29 00:32:39] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-29 00:32:39] Converting transcript.pdf -> raw/text/transcript.txt
+[2025-12-29 00:32:39] Detected Major='Computer Science'
+[2025-12-29 00:32:39] Credits Completed='62.0'
+[2025-12-29 00:32:39] Computed major_key='computer_science'
+[2025-12-29 00:32:39] Selected plan PDF: course_plan_computer_science.pdf
+[2025-12-29 00:32:39] Copied selected plan -> raw/pdf/course_plan.pdf (exam-required name)
+[2025-12-29 00:32:39] Keeping existing raw/text/course_plan.txt (already contains 45 course codes; likely manual/OCR-fixed).
+[2025-12-29 00:32:39] Created processed/reports/student_info.txt
+[2025-12-29 00:32:39] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-29 00:32:39] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-29 00:32:39] Splitting transcript by semester (2-column aware)...
+[2025-12-29 00:32:39] Extracting course codes + counts...
+[2025-12-29 00:32:39] Semester=First_Semester_2024_2025 courses=7
+[2025-12-29 00:32:39] Semester=First_Semester_2025_2026 courses=7
+[2025-12-29 00:32:39] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-29 00:32:39] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-29 00:32:39] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-29 00:32:39] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-29 00:32:39] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-29 00:32:39] Done: processed/split/
+[2025-12-29 00:32:39] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-29 00:32:39] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-29 00:32:40] Sorting semester files...
+[2025-12-29 00:32:40] Writing final_transcript_summary.txt...
+[2025-12-29 00:32:40] Creating Remaining_Courses...
+[2025-12-29 00:32:40] Done: processed/merged/
+[2025-12-29 00:32:40] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-29 00:32:40] All steps completed.
+[2025-12-29 00:37:30] Cleaning processed outputs...
+[2025-12-29 00:37:30] Clean done.
+[2025-12-29 00:37:30] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-29 00:37:30] Converting transcript.pdf -> raw/text/transcript.txt
+[2025-12-29 00:37:30] Detected Major='Computer Science'
+[2025-12-29 00:37:30] Credits Completed='62.0'
+[2025-12-29 00:37:30] Computed major_key='computer_science'
+[2025-12-29 00:37:30] Selected plan PDF: course_plan_computer_science.pdf
+[2025-12-29 00:37:30] Copied selected plan -> raw/pdf/course_plan.pdf (exam-required name)
+[2025-12-29 00:37:30] Keeping existing raw/text/course_plan.txt (already contains 45 course codes; likely manual/OCR-fixed).
+[2025-12-29 00:37:30] Created processed/reports/student_info.txt
+[2025-12-29 00:37:30] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-29 00:37:30] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-29 00:37:30] Splitting transcript by semester (2-column aware)...
+[2025-12-29 00:37:30] Extracting course codes + counts...
+[2025-12-29 00:37:30] Semester=First_Semester_2024_2025 courses=7
+[2025-12-29 00:37:30] Semester=First_Semester_2025_2026 courses=7
+[2025-12-29 00:37:30] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-29 00:37:30] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-29 00:37:30] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-29 00:37:30] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-29 00:37:30] Wrote: /home/sherif453/os_final_exam_input/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-29 00:37:30] Done: processed/split/
+[2025-12-29 00:37:30] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-29 00:37:30] Running: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-29 00:37:30] Sorting semester files...
+[2025-12-29 00:37:30] Writing final_transcript_summary.txt...
+[2025-12-29 00:37:31] Creating Remaining_Courses...
+[2025-12-29 00:37:31] Done: processed/merged/
+[2025-12-29 00:37:31] OK: /home/sherif453/os_final_exam_input/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-29 00:37:31] All steps completed.
+[2025-12-29 14:46:38] Running: /home/sherif453/os_final_exam/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-29 14:46:38] Converting transcript.pdf -> raw/text/transcript.txt
+[2025-12-29 14:46:39] Detected Major='Computer Science'
+[2025-12-29 14:46:39] Credits Completed='62.0'
+[2025-12-29 14:46:39] Computed major_key='computer_science'
+[2025-12-29 14:46:39] Selected plan PDF: course_plan_computer_science.pdf
+[2025-12-29 14:46:39] Copied selected plan -> raw/pdf/course_plan.pdf (exam-required name)
+[2025-12-29 14:46:39] Keeping existing raw/text/course_plan.txt (already contains 45 course codes; likely manual/OCR-fixed).
+/home/sherif453/os_final_exam/linux_exam_232000439/scripts/extract_info.sh: line 113: /home/sherif453/os_final_exam/linux_exam_232000439/processed/reports/student_info.txt: Permission denied
+[2025-12-29 14:46:39] ERROR: Failed: /home/sherif453/os_final_exam/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-29 14:46:46] Cleaning processed outputs...
+[2025-12-29 14:46:46] Clean done.
+[2025-12-29 14:46:49] Running: /home/sherif453/os_final_exam/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-29 14:46:49] Converting transcript.pdf -> raw/text/transcript.txt
+[2025-12-29 14:46:49] Detected Major='Computer Science'
+[2025-12-29 14:46:49] Credits Completed='62.0'
+[2025-12-29 14:46:49] Computed major_key='computer_science'
+[2025-12-29 14:46:49] Selected plan PDF: course_plan_computer_science.pdf
+[2025-12-29 14:46:49] Copied selected plan -> raw/pdf/course_plan.pdf (exam-required name)
+[2025-12-29 14:46:49] Keeping existing raw/text/course_plan.txt (already contains 45 course codes; likely manual/OCR-fixed).
+[2025-12-29 14:46:49] Created processed/reports/student_info.txt
+[2025-12-29 14:46:49] OK: /home/sherif453/os_final_exam/linux_exam_232000439/scripts/extract_info.sh
+[2025-12-29 14:46:49] Running: /home/sherif453/os_final_exam/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-29 14:46:49] Splitting transcript by semester (2-column aware)...
+[2025-12-29 14:46:49] Extracting course codes + counts...
+[2025-12-29 14:46:49] Semester=First_Semester_2024_2025 courses=7
+[2025-12-29 14:46:49] Semester=First_Semester_2025_2026 courses=7
+[2025-12-29 14:46:49] Semester=Second_Semester_2023_2024 courses=7
+[2025-12-29 14:46:49] Semester=Second_Semester_2024_2025 courses=7
+[2025-12-29 14:46:49] Semester=Summer_Semester_2023_2024 courses=1
+[2025-12-29 14:46:49] Semester=Summer_Semester_2024_2025 courses=1
+[2025-12-29 14:46:49] Wrote: /home/sherif453/os_final_exam/linux_exam_232000439/processed/split/semester_course_counts.tsv
+[2025-12-29 14:46:49] Done: processed/split/
+[2025-12-29 14:46:49] OK: /home/sherif453/os_final_exam/linux_exam_232000439/scripts/split_and_process.sh
+[2025-12-29 14:46:49] Running: /home/sherif453/os_final_exam/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-29 14:46:49] Sorting semester files...
+[2025-12-29 14:46:50] Writing final_transcript_summary.txt...
+[2025-12-29 14:46:50] Creating Remaining_Courses...
+[2025-12-29 14:46:51] Done: processed/merged/
+[2025-12-29 14:46:51] OK: /home/sherif453/os_final_exam/linux_exam_232000439/scripts/merge_results.sh
+[2025-12-29 14:46:51] All steps completed.

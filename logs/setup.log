@@ -1,0 +1,20 @@
+[2025-12-27 04:40:41] Starting setup for RegNo=232000439
+[2025-12-27 04:40:41] Created: linux_exam_232000439/raw/pdf
+[2025-12-27 04:40:41] Created: linux_exam_232000439/raw/pdf/course_plans
+[2025-12-27 04:40:41] Created: linux_exam_232000439/raw/text
+[2025-12-27 04:40:41] Created: linux_exam_232000439/processed/split
+[2025-12-27 04:40:41] Created: linux_exam_232000439/processed/merged
+[2025-12-27 04:40:41] Created: linux_exam_232000439/processed/reports
+[2025-12-27 04:40:41] Exists: linux_exam_232000439/logs
+[2025-12-27 04:40:41] Created: linux_exam_232000439/scripts
+[2025-12-27 04:40:41] Moved transcript.pdf -> linux_exam_232000439/raw/pdf/
+[2025-12-27 04:40:41] Moved course_plan.pdf -> linux_exam_232000439/raw/pdf/
+[2025-12-27 04:40:41] Moved course_plan_GM.pdf -> linux_exam_232000439/raw/pdf/course_plans/
+[2025-12-27 04:40:41] Moved course_plan_artificial_intelligence.pdf -> linux_exam_232000439/raw/pdf/course_plans/
+[2025-12-27 04:40:41] Moved course_plan_computer_science.pdf -> linux_exam_232000439/raw/pdf/course_plans/
+[2025-12-27 04:40:41] Moved course_plan_cybersecurity.pdf -> linux_exam_232000439/raw/pdf/course_plans/
+[2025-12-27 04:40:41] Moved course_plan_information_systems.pdf -> linux_exam_232000439/raw/pdf/course_plans/
+[2025-12-27 04:40:41] Moved course_plan_software_engineering.pdf -> linux_exam_232000439/raw/pdf/course_plans/
+[2025-12-27 04:40:41] Moved full_name.txt -> linux_exam_232000439/
+[2025-12-27 04:40:41] Moved registration_number.txt -> linux_exam_232000439/
+[2025-12-27 04:40:41] Setup complete: linux_exam_232000439

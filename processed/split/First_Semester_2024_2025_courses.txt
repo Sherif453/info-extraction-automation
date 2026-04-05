@@ -1,0 +1,10 @@
+Name: Sherif Hany Ibrahim Mohamed Hassan Kamar
+Semester: First Semester / 2024-2025
+----------------------------------------
+EBA1203    Calculus I
+CNC1401    Entrepreneurship Skills
+CCS2102    Digital Logic Design
+CCS1001    Discrete Structures
+CCS2303    Object-Oriented Programming
+CCS2201    Introduction to Networks
+CIS2101   Database Systems

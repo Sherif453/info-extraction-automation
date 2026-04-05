@@ -1,0 +1,52 @@
+UNR1403 Academic English
+UNR1302 Fundamentals of Business
+UNR1102 Human Rights and Anti-corruption
+EBA1203 Calculus I
+EBA1110 Physics
+CCS1101 Introduction to Computer Science
+CIS1000 Introduction to Information Systems
+EBA0201 Precalculus
+GLA0001 Remedial English
+
+EBA1204 Calculus II
+UNR2101 Communication and Presentation Skills
+UNR1407 Academic Writing
+EBA0300 Science Elective
+CCS1302 Problem Solving and Programming
+CCS1001 Discrete Structures
+CNC1401 Entrepreneurship Skills
+
+CCS2102 Digital Logic Design
+CCS2303 Object-Oriented Programming
+EBA2204 Linear Algebra
+CCS2201 Introduction to Networks
+CIS2101 Database Systems
+EBA2203 Probability and Statistics
+
+CCS2401 Data Structures and Algorithms
+CSE2001 Introduction to Software Engineering
+CCS2304 Advanced Programming Applications
+CCS2305 Web Programming
+CCS2103 Introduction to Computer Architecture
+CCY2001 Introduction to Cybersecurity
+
+CAI3101 Introduction to Artificial Intelligence
+EBA3202 Differential Equations
+CCS3402 Theory of Computation
+CCS3202 Systems Programming
+CCS3203 Operating Systems
+CIT3200 Professional Training in Mobile App Programming
+
+EBA3201 Advanced Statistics
+CCS3501 Computer Graphics
+CCS3403 Computing Algorithms
+CCS3002 Numerical Methods
+CCS3003 System Models and Simulation
+
+CCS4306 Structure of Programming Languages
+CCS4903 Computing and Society
+CCS4901 Project I
+
+CCS4204 Computer System Security
+CCS4502 Human Computer Interaction
+CCS4902 Project II

@@ -1,0 +1,76 @@
+============================================================
+SEMESTER: Second Semester / 2023-2024
+============================================================
+Name: Sherif Hany Ibrahim Mohamed Hassan Kamar
+Semester: Second Semester / 2023-2024
+----------------------------------------
+CCS1101   Introduction to Computing
+CIS1000   Introduction to Information Systems
+EBA0201   Precalculus
+EBA1110   Physics
+UNR1102   Creativity and Innovation
+UNR1302   Fundamentals of Business
+UNR1403   Academic English
+
+============================================================
+SEMESTER: Summer Semester / 2023-2024
+============================================================
+Name: Sherif Hany Ibrahim Mohamed Hassan Kamar
+Semester: Summer Semester / 2023-2024
+----------------------------------------
+CCS1302   Problem Solving and Programming
+
+============================================================
+SEMESTER: First Semester / 2024-2025
+============================================================
+Name: Sherif Hany Ibrahim Mohamed Hassan Kamar
+Semester: First Semester / 2024-2025
+----------------------------------------
+CCS1001   Discrete Structures
+CCS2102   Digital Logic Design
+CCS2201   Introduction to Networks
+CCS2303   Object-Oriented Programming
+CIS2101   Database Systems
+CNC1401   Entrepreneurship Skills
+EBA1203   Calculus I
+
+============================================================
+SEMESTER: Second Semester / 2024-2025
+============================================================
+Name: Sherif Hany Ibrahim Mohamed Hassan Kamar
+Semester: Second Semester / 2024-2025
+----------------------------------------
+CCS2103   Introduction to Computer Architecture
+CCS2304   Advanced Programming Applications
+CCS2305   Web Programming
+CCS2401   Data Structures and Algorithms
+CCY2001   Introduction to Cybersecurity
+CSE2001   Introduction to Software Engineering
+EBA1204   Calculus II
+
+============================================================
+SEMESTER: Summer Semester / 2024-2025
+============================================================
+Name: Sherif Hany Ibrahim Mohamed Hassan Kamar
+Semester: Summer Semester / 2024-2025
+----------------------------------------
+EBA2204   Linear Algebra
+
+============================================================
+SEMESTER: First Semester / 2025-2026
+============================================================
+Name: Sherif Hany Ibrahim Mohamed Hassan Kamar
+Semester: First Semester / 2025-2026
+----------------------------------------
+CAI3101   Introduction to Artificial Intelligence
+CCS3202   Systems Programming
+CCS3203   Operating Systems
+CCS3402   Theory of Computation
+CIT3200   Prof. Training in Mobile App Programming
+EBA2203   Probability & Statistics
+EBA3202   Differential Equations
+
+==================== FINAL SUMMARY ====================
+Total number of courses: 30
+Number of semesters: 6
+Average courses per semester: 5.00
